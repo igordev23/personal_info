@@ -233,6 +233,15 @@
       "local": "Piripiri - PI",
       "canal": "Indeed (formulário preenchido, não enviado)",
       "status": "não enviada — decisão do dono; vigilante exige curso de formação (CNV)"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "Clínica Viore",
+      "vaga": "Assistente Comercial e Administrativo",
+      "local": "Piripiri - PI",
+      "canal": "WhatsApp (86) 99496-4957",
+      "curriculo": "curriculo-igor-santos-assistente-comercial.pdf",
+      "status": "a enviar"
     }
   ],
   "empresas_bloqueadas": [
