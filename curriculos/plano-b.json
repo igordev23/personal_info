@@ -180,7 +180,7 @@
       "local": "Piripiri - PI",
       "canal": "Gupy",
       "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
-      "status": "não enviada — é banco de talentos (vaga futura); decidir se cadastra"
+      "status": "descartada por decisão do dono (banco de talentos) — empresa bloqueada no script"
     },
     {
       "data": "2026-12-13",
@@ -191,5 +191,8 @@
       "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
       "status": "já estava candidatado antes (detectado em Minhas candidaturas)"
     }
+  ],
+  "empresas_bloqueadas": [
+    "Drogaria Globo"
   ]
 }
