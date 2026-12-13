@@ -2,7 +2,6 @@
   "versao": 1,
   "atualizado": "2026-12-12",
   "observacao": "Fonte da verdade dos dados usados nos currículos 'plano B' (vagas fora de TI). O HTML de cada currículo repete estes dados; se mudar algo aqui, atualize o HTML correspondente. NUNCA colocar CPF, RG ou endereço completo aqui: este repositório é público (GitHub Pages). Documentos e endereço ficam em linkedin-auto-apply/config/personal.local.js, que é gitignored.",
-
   "dados_publicos": {
     "nome": "Igor Santos",
     "nome_completo": "Francisco Igor Silva Santos",
@@ -15,14 +14,12 @@
     "linkedin": "https://www.linkedin.com/in/igorsantos-dev",
     "github": "https://github.com/igordev23"
   },
-
   "cnh": {
     "categoria": "AB",
     "tem": true,
     "pratica_de_direcao": true,
     "observacao": "CNH AB com prática de direção no dia a dia. Não informar 'anos de CNH' nem categoria C/D/E."
   },
-
   "disponibilidade": {
     "cidade_da_vaga": "Piripiri - PI (mesma cidade onde mora)",
     "viagens": true,
@@ -30,9 +27,10 @@
     "inicio": "imediato",
     "turnos_fins_de_semana": true,
     "mudanca_de_cidade": "avaliar caso a caso (tem vínculo com Piripiri)",
-    "cursos_nr": "disponível para fazer NR 10 e NR 35 se a empresa exigir (não possui nenhum dos dois)"
+    "cursos_nr": "disponível para fazer NR 10 e NR 35 se a empresa exigir (não possui nenhum dos dois)",
+    "veiculo_proprio": "moto (informado em 13/12/2026)",
+    "meio_de_transporte": "moto própria (quando a opção é só \"transporte público\" ou \"transporte próprio\", responder transporte próprio)"
   },
-
   "experiencias": [
     {
       "cargo": "Atendente",
@@ -40,7 +38,13 @@
       "local": "Piripiri - PI",
       "periodo": "2021 - 2024",
       "duracao": "3 anos",
-      "relevante_para": ["atendimento ao cliente", "comércio", "recepção", "serviços", "campo"],
+      "relevante_para": [
+        "atendimento ao cliente",
+        "comércio",
+        "recepção",
+        "serviços",
+        "campo"
+      ],
       "bullets": [
         "Atendimento ao público no balcão e no caixa, orientando o cliente sobre produtos, pedidos e prazos de entrega.",
         "Resolução de problemas no ato: pedido errado, troca e reclamação, buscando resolver sem precisar escalar.",
@@ -55,7 +59,13 @@
       "local": "Piripiri - PI",
       "periodo": "mar/2025 - mar/2026",
       "duracao": "12 meses",
-      "relevante_para": ["técnico", "instalação", "manutenção", "eletrônica básica", "testes"],
+      "relevante_para": [
+        "técnico",
+        "instalação",
+        "manutenção",
+        "eletrônica básica",
+        "testes"
+      ],
       "bullets": [
         "Montagem e ligação de sensores e atuadores em bancada, com firmware em C para microcontrolador.",
         "Testes e validação de hardware: medição, conferência de conexão e correção de falha de instalação.",
@@ -68,14 +78,17 @@
       "local": "remoto",
       "periodo": "ago/2026 - out/2026",
       "duracao": "3 meses",
-      "relevante_para": ["tecnologia", "trabalho remoto", "prazo"],
+      "relevante_para": [
+        "tecnologia",
+        "trabalho remoto",
+        "prazo"
+      ],
       "bullets": [
         "Migração de plataforma interna para TypeScript, em produção, em conjunto com o time editorial.",
         "Trabalho remoto com prazo, revisão de código e registro de tarefas."
       ]
     }
   ],
-
   "formacao": [
     {
       "curso": "Tecnólogo em Análise e Desenvolvimento de Sistemas",
@@ -92,19 +105,22 @@
       "grau": "médio"
     }
   ],
-
   "cursos": [
     "Formação técnica em Operador de Computador",
     "Node.js",
     "ReactJS Foundations",
     "Amazon EC2 (Introduction to)"
   ],
-
   "idiomas": [
-    { "idioma": "Português", "nivel": "nativo" },
-    { "idioma": "Inglês", "nivel": "intermediário (leitura técnica e conversação em desenvolvimento)" }
+    {
+      "idioma": "Português",
+      "nivel": "nativo"
+    },
+    {
+      "idioma": "Inglês",
+      "nivel": "intermediário (leitura técnica e conversação em desenvolvimento)"
+    }
   ],
-
   "conhecimentos": [
     {
       "area": "Redes de computadores",
@@ -127,19 +143,17 @@
       "detalhe": "separação de material, conferência do serviço feito e anotação por escrito"
     }
   ],
-
   "nao_afirmar": [
     "Instalação de fibra óptica na prática (só a base de redes da faculdade)",
     "NR 10 e NR 35 (não possui)",
     "Cursos técnicos de elétrica, altura ou telecom",
-    "CNH categoria C, D ou E",
     "Experiência em chão de fábrica, indústria ou linha de produção",
     "Tempo de CNH/anos dirigindo profissionalmente",
-    "Métricas que não foram medidas no trabalho anterior"
+    "Métricas que não foram medidas no trabalho anterior",
+    "Moto com habilitação para outra categoria além de AB",
+    "Disponibilidade de horário à noite/fechamento (resposta padrão: comercial, manhã/tarde)"
   ],
-
   "resumo_curto": "Três anos de atendimento direto ao público, acostumado a lidar com gente todos os dias e a resolver problema na hora, sem deixar o cliente esperando. Formação técnica em Análise e Desenvolvimento de Sistemas, com base de redes de computadores e de manutenção de equipamentos. CNH AB, com prática de direção, e disponibilidade para viagens e para trabalho em campo.",
-
   "candidaturas": [
     {
       "data": "2026-12-12",
@@ -149,6 +163,33 @@
       "canal": "e-mail curriculos@zaaztelecom.com.br",
       "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
       "status": "a enviar"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "Grupo Hiper Farma",
+      "vaga": "Balconista de Farmácia",
+      "local": "Piripiri - PI",
+      "canal": "Gupy",
+      "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
+      "status": "enviada — confirmada em Minhas candidaturas"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "Drogaria Globo",
+      "vaga": "Auxiliar de Estoque",
+      "local": "Piripiri - PI",
+      "canal": "Gupy",
+      "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
+      "status": "não enviada — é banco de talentos (vaga futura); decidir se cadastra"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "RD Saúde - Farmácias",
+      "vaga": "Atendente de Farmácia",
+      "local": "Piripiri - PI",
+      "canal": "Gupy",
+      "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
+      "status": "já estava candidatado antes (detectado em Minhas candidaturas)"
     }
   ]
 }
