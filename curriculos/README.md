@@ -36,3 +36,23 @@ quebra de página.
 Nome, telefone, e-mail, cidade, formação e CNH estão no topo de cada HTML. Se mudar um dado,
 mude em todos os arquivos — e no `config/candidate.js` do `linkedin-auto-apply`, que é o que
 os formulários de candidatura leem.
+
+## `plano-b.json` — os dados soltos
+
+É a fonte da verdade dos fatos usados nestes currículos: dados públicos, CNH,
+disponibilidade, as três experiências (com bullets prontos), formação, cursos, idiomas,
+conhecimentos, o resumo curto e a lista de **`nao_afirmar`** (o que não pode entrar no
+currículo porque não é verdade ou não foi medido).
+
+Também guarda o log `candidaturas`: onde mandou, por qual canal, com qual PDF e em que pé
+está. Ao enviar uma candidatura, troque o `status` (`a enviar` → `enviada` → `entrevista` →
+`resposta: não` / `contratado`).
+
+Regras:
+
+- **Nada de CPF, RG ou endereço completo** aqui — este repositório é público (GitHub Pages).
+  Documento e endereço ficam em `linkedin-auto-apply/config/personal.local.js`, gitignored.
+- O HTML é o layout; o JSON são os fatos. Mudou um fato? Mude no JSON **e** no HTML do
+  currículo que já existe. Cada currículo novo parte do JSON.
+- `nao_afirmar` existe para não inventar. Se a vaga pede algo da lista, escreva
+  "disponibilidade para aprender/fazer", nunca "experiência em".
