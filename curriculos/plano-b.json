@@ -190,6 +190,49 @@
       "canal": "Gupy",
       "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
       "status": "já estava candidatado antes (detectado em Minhas candidaturas)"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "Adobe/CREFISA",
+      "vaga": "Assistente de Atendimento - Oferta de Empréstimo",
+      "local": "Piripiri - PI",
+      "canal": "Indeed Apply",
+      "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
+      "status": "enviada — reprovação automática da empresa no mesmo dia"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "EVER Trade Marketing",
+      "vaga": "Promotor de Merchandising",
+      "local": "Piripiri - PI",
+      "canal": "Indeed Apply",
+      "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
+      "status": "enviada — currículo em análise"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "Crefisa/Adobe (Adobe Assessoria de Serviços Cadastrais)",
+      "vaga": "Assistente de Atendimento - Vendas/Comercial - Produto Financeiro/Bancário",
+      "local": "Piripiri - PI",
+      "canal": "Indeed Apply",
+      "curriculo": "curriculo-igor-santos-tecnico-operacional.pdf",
+      "status": "enviada — currículo em análise"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "Espaçolaser Depilação",
+      "vaga": "Consultora de Vendas",
+      "local": "Piripiri - PI",
+      "canal": "Indeed (formulário preenchido, não enviado)",
+      "status": "não enviada — decisão do dono: sem vaga de consultor de vendas"
+    },
+    {
+      "data": "2026-12-13",
+      "empresa": "Seguro Segurança",
+      "vaga": "Vigilante intermitente",
+      "local": "Piripiri - PI",
+      "canal": "Indeed (formulário preenchido, não enviado)",
+      "status": "não enviada — decisão do dono; vigilante exige curso de formação (CNV)"
     }
   ],
   "empresas_bloqueadas": [
