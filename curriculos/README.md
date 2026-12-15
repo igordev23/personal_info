@@ -10,6 +10,9 @@ habilitação, formação e disponibilidade — não projeto de código.
 | `zaaz-tecnico-operacional-email.txt` | texto do e-mail de candidatura (a vaga pede envio por e-mail) |
 | `viore-assistente-comercial.html` → `curriculo-igor-santos-assistente-comercial.pdf` | Assistente Comercial e Administrativo — Clínica Viore (Piripiri – PI) |
 | `viore-assistente-comercial-whatsapp.txt` | mensagem de envio (a vaga pede currículo por WhatsApp) |
+| `curriculo-igor-santos-geral.html` → `curriculo-igor-santos-geral.pdf` | **Currículo geral** — serve para qualquer vaga (atendimento, vendas, admin, TI) |
+| `viore-assistente-comercial.html` → `curriculo-igor-santos-assistente-comercial.pdf` | Assistente Comercial e Administrativo — Clínica Viore (Piripiri – PI) |
+| `viore-assistente-comercial-whatsapp.txt` | mensagem de envio (a vaga pede currículo por WhatsApp) |
 
 ## Como gerar o PDF
 
